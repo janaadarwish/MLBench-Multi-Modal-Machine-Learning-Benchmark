@@ -1,0 +1,32 @@
+{
+  "img_size": [
+    128,
+    128
+  ],
+  "hog_params": {
+    "orientations": 9,
+    "pixels_per_cell": [
+      16,
+      16
+    ],
+    "cells_per_block": [
+      2,
+      2
+    ],
+    "block_norm": "L2-Hys"
+  },
+  "hist_bins": 16,
+  "hog_dim": 1764,
+  "hist_dim": 48,
+  "raw_feature_dim": 1812,
+  "classes": [
+    "forest",
+    "glacier",
+    "mountain",
+    "sea",
+    "street"
+  ],
+  "random_state": 42,
+  "pca_variance": 0.95,
+  "final_feature_dim": 415
+}

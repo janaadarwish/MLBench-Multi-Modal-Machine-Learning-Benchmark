@@ -15,7 +15,6 @@ __pycache__/
 
 # Datasets
 datasets/
-data/
 *.zip
 
 # Environment Variables

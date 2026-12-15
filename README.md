@@ -207,7 +207,7 @@ Run the notebooks in dependency order, using the notebook's own directory as the
 9. `part_a_numerical/ensemble/01_ensemble_model.ipynb`
 10. `part_a_numerical/04_models_comparison.ipynb`
 
-### B — Images
+### B — Images..
 
 Download the Intel dataset from the link above or use `part_b_images/data.ipynb` to download it using KaggleHub. The download notebook prints the dataset location; it does not automatically populate the expected training and test directories.
 
@@ -246,7 +246,7 @@ The text notebooks contain Google Colab upload and Google Drive paths. Run them 
 
 Python · NumPy · pandas · scikit-learn · scikit-image · Pillow · NLTK · Matplotlib · Seaborn · Plotly · Streamlit · Joblib · Jupyter · Git/GitHub
 
-## Report
+## Report.
 
 The project documentation and final report belong in the `report/` directory. The contribution table and cover sheet belong in `admin/`.
 
